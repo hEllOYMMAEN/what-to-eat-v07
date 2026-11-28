@@ -8,14 +8,30 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "김치찌개"
+      "김치찌개",
+      "김치찌개 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "찌개"
+    ],
+    "mainIngredients": [
+      "김치",
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 2,
@@ -26,32 +42,64 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "된장찌개"
+      "된장찌개",
+      "된장 찌개"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "찌개"
+    ],
+    "mainIngredients": [
+      "된장",
+      "두부"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 3,
     "name": "순두부찌개",
     "category": "한식",
     "emoji": "🍚",
-    "price": 10000,
-    "spice": 1,
+    "price": 11000,
+    "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "순두부찌개"
+      "순두부찌개",
+      "순두부 찌개"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "순두부"
+    ],
+    "mainIngredients": [
+      "순두부",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 4,
@@ -62,14 +110,30 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "제육볶음"
+      "제육볶음",
+      "제육백반"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "제육"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "고추장"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "볶음",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 5,
@@ -80,14 +144,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "불고기"
+      "불고기",
+      "불고기 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "불고기 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "양파"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 6,
@@ -98,14 +178,30 @@
     "spice": 1,
     "portion": "든든하게",
     "keywords": [
-      "비빔밥"
+      "비빔밥",
+      "비빔밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "비빔밥 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "채소"
+    ],
+    "temperature": "상온",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 7,
@@ -116,14 +212,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "돼지국밥"
+      "돼지국밥",
+      "돼지국밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "국밥"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 8,
@@ -134,12 +246,28 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "설렁탕"
+      "설렁탕",
+      "설렁탕 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "설렁탕 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 9,
@@ -150,32 +278,30 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "육개장"
+      "육개장",
+      "육개장 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
-  },
-  {
-    "id": 10,
-    "name": "냉면",
-    "category": "한식",
-    "emoji": "🍚",
-    "price": 11000,
-    "spice": 0,
-    "portion": "가볍게",
-    "keywords": [
-      "냉면"
     ],
-    "ageGroups": [
-      "10대",
-      "20대",
-      "30~40대",
-      "50대 이상"
-    ]
+    "relatedKeywords": [
+      "육개장 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "대파"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 11,
@@ -186,12 +312,28 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "갈비탕"
+      "갈비탕",
+      "갈비탕 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "갈비탕 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "소갈비",
+      "무"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 12,
@@ -202,32 +344,64 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "삼계탕"
+      "삼계탕",
+      "삼계탕 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "삼계탕 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "찹쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 13,
     "name": "부대찌개",
     "category": "한식",
     "emoji": "🍚",
-    "price": 11000,
-    "spice": 1,
+    "price": 12000,
+    "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "부대찌개"
+      "부대찌개",
+      "부대찌개 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "부대찌개 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "햄",
+      "김치"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 14,
@@ -238,14 +412,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "칼국수"
+      "칼국수",
+      "칼국수 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "칼국수 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "밀가루",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 15,
@@ -256,14 +446,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "쌈밥"
+      "쌈밥",
+      "쌈밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "쌈밥 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "쌈채소"
+    ],
+    "temperature": "상온",
+    "foodType": "정식",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 16,
@@ -274,86 +480,166 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "보쌈"
+      "보쌈",
+      "보쌈 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "보쌈 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "배추"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "찜",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 101,
-    "name": "초밥",
+    "name": "모둠초밥",
     "category": "일식",
     "emoji": "🍣",
     "price": 15000,
     "spice": 0,
-    "portion": "가볍게",
+    "portion": "든든하게",
     "keywords": [
-      "초밥"
+      "모둠초밥",
+      "모둠초밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "초밥"
+    ],
+    "mainIngredients": [
+      "생선",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 102,
-    "name": "돈카츠",
+    "name": "등심카츠",
     "category": "일식",
     "emoji": "🍣",
     "price": 12000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "돈카츠"
+      "등심카츠",
+      "등심카츠 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "돈카츠"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "빵가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 103,
-    "name": "라멘",
+    "name": "기본 라멘",
     "category": "일식",
     "emoji": "🍣",
     "price": 11000,
-    "spice": 1,
+    "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "라멘"
+      "라멘",
+      "일본 라멘"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "일본식 면요리"
+    ],
+    "mainIngredients": [
+      "면",
+      "육수"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 104,
-    "name": "우동",
+    "name": "가케우동",
     "category": "일식",
     "emoji": "🍣",
     "price": 9500,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "우동"
+      "가케우동",
+      "가케우동 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "우동"
+    ],
+    "mainIngredients": [
+      "면",
+      "다시마"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 105,
@@ -364,14 +650,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "규동"
+      "규동",
+      "규동 덮밥"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "일본식 덮밥"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 106,
@@ -382,32 +684,64 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "가츠동"
+      "가츠동",
+      "카츠동"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "돈카츠 덮밥"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "쌀",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 107,
-    "name": "소바",
+    "name": "자루소바",
     "category": "일식",
     "emoji": "🍣",
     "price": 10500,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "소바"
+      "자루소바",
+      "자루소바 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "소바"
+    ],
+    "mainIngredients": [
+      "메밀"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 108,
@@ -418,14 +752,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "오므라이스"
+      "오므라이스",
+      "오므라이스 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "오므라이스 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "달걀",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 109,
@@ -436,14 +786,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "카레라이스"
+      "카레라이스",
+      "카레라이스 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "일본식 카레"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "카레"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 110,
@@ -454,14 +820,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "텐동"
+      "텐동",
+      "텐동 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "텐동 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "새우",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 111,
@@ -472,14 +854,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "사케동"
+      "사케동",
+      "사케동 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "연어덮밥"
+    ],
+    "mainIngredients": [
+      "연어",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 112,
@@ -490,14 +888,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "야키소바"
+      "야키소바",
+      "야키소바 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "야키소바 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "면",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 201,
@@ -508,14 +922,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "짜장면"
+      "짜장면",
+      "자장면"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중국집"
+    ],
+    "mainIngredients": [
+      "면",
+      "춘장"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 202,
@@ -526,14 +956,30 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "짬뽕"
+      "짬뽕",
+      "짬뽕 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중국집"
+    ],
+    "mainIngredients": [
+      "면",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 203,
@@ -544,13 +990,30 @@
     "spice": 3,
     "portion": "든든하게",
     "keywords": [
-      "마라탕"
+      "마라탕",
+      "마라탕 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "마라탕 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "채소",
+      "마라",
+      "고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 204,
@@ -561,31 +1024,64 @@
     "spice": 3,
     "portion": "든든하게",
     "keywords": [
-      "마라샹궈"
+      "마라샹궈",
+      "마라 샹궈"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "마라요리"
+    ],
+    "mainIngredients": [
+      "채소",
+      "마라",
+      "고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "볶음",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 205,
-    "name": "볶음밥",
+    "name": "계란볶음밥",
     "category": "중식",
     "emoji": "🥟",
     "price": 9500,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "볶음밥"
+      "계란볶음밥",
+      "계란볶음밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식볶음밥"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 206,
@@ -596,14 +1092,31 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "마파두부덮밥"
+      "마파두부덮밥",
+      "마파두부밥"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "마파두부"
+    ],
+    "mainIngredients": [
+      "두부",
+      "쌀",
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 207,
@@ -614,14 +1127,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "잡채밥"
+      "잡채밥",
+      "잡채밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중국집"
+    ],
+    "mainIngredients": [
+      "당면",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 208,
@@ -632,14 +1161,31 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "탄탄면"
+      "탄탄면",
+      "탄탄면 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식 면요리"
+    ],
+    "mainIngredients": [
+      "면",
+      "참깨",
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 209,
@@ -650,14 +1196,30 @@
     "spice": 1,
     "portion": "든든하게",
     "keywords": [
-      "우육면"
+      "우육면",
+      "우육면 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "우육면 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "면"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 210,
@@ -668,50 +1230,98 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "딤섬"
+      "딤섬",
+      "딤섬 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "딤섬 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "밀가루",
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "만두",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 211,
     "name": "꿔바로우",
     "category": "중식",
     "emoji": "🥟",
-    "price": 16000,
+    "price": 14000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "꿔바로우"
+      "꿔바로우",
+      "꿔바로우 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식 요리"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "전분"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 212,
     "name": "유린기",
     "category": "중식",
     "emoji": "🥟",
-    "price": 17000,
+    "price": 15000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "유린기"
+      "유린기",
+      "유린기 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식 요리"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 301,
@@ -722,14 +1332,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "토마토 파스타"
+      "토마토 파스타",
+      "토마토 스파게티"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "토마토"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 302,
@@ -740,14 +1366,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "크림 파스타"
+      "크림 파스타",
+      "크림 스파게티"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "크림"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 303,
@@ -756,95 +1398,168 @@
     "emoji": "🍝",
     "price": 14000,
     "spice": 1,
-    "portion": "가볍게",
+    "portion": "든든하게",
     "keywords": [
-      "알리오 올리오"
+      "알리오 올리오",
+      "알리오올리오"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "마늘"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 304,
     "name": "마르게리타 피자",
     "category": "양식",
     "emoji": "🍕",
-    "price": 17000,
+    "price": 14000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "마르게리타",
       "마르게리타 피자",
-      "토마토",
-      "모차렐라",
-      "바질",
-      "피자"
+      "마르게리타"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "화덕피자",
+      "피자 전문점"
+    ],
+    "mainIngredients": [
+      "밀가루",
+      "토마토",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 999,
     "name": "고르곤졸라 피자",
     "category": "양식",
     "emoji": "🍕",
-    "price": 19000,
+    "price": 15000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "고르곤졸라",
       "고르곤졸라 피자",
-      "치즈",
-      "꿀",
-      "피자"
+      "고르곤졸라"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "피자 전문점"
+    ],
+    "mainIngredients": [
+      "밀가루",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 305,
-    "name": "리조또",
+    "name": "치즈 리조또",
     "category": "양식",
     "emoji": "🍝",
     "price": 16000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "리조또"
+      "치즈 리조또",
+      "치즈 리조또 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "리조또"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 306,
     "name": "스테이크",
     "category": "양식",
     "emoji": "🍝",
-    "price": 25000,
+    "price": 28000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "스테이크"
+      "스테이크",
+      "스테이크하우스"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "그릴 레스토랑",
+      "양식 스테이크"
+    ],
+    "mainIngredients": [
+      "소고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 307,
@@ -855,14 +1570,29 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "함박스테이크"
+      "함박스테이크",
+      "함바그"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "함박스테이크 전문점"
+    ],
+    "mainIngredients": [
+      "다진고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 308,
@@ -873,14 +1603,31 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "라자냐"
+      "라자냐",
+      "라자냐 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "이탈리안 레스토랑"
+    ],
+    "mainIngredients": [
+      "면",
+      "고기",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 309,
@@ -891,14 +1638,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "그라탕"
+      "그라탕",
+      "그라탕 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "이탈리안 레스토랑"
+    ],
+    "mainIngredients": [
+      "감자",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 310,
@@ -909,14 +1672,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "필라프"
+      "필라프",
+      "필라프 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "필라프 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 311,
@@ -927,14 +1706,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "뇨키"
+      "뇨키",
+      "뇨키 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "이탈리안 레스토랑"
+    ],
+    "mainIngredients": [
+      "감자",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 312,
@@ -945,14 +1740,30 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "수프와 빵"
+      "수프와 빵",
+      "수프와 빵 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "수프"
+    ],
+    "mainIngredients": [
+      "빵",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 401,
@@ -963,32 +1774,65 @@
     "spice": 2,
     "portion": "가볍게",
     "keywords": [
-      "떡볶이"
+      "떡볶이",
+      "떡볶이 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "분식"
+    ],
+    "mainIngredients": [
+      "떡",
+      "어묵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 402,
-    "name": "김밥",
+    "name": "기본 김밥",
     "category": "분식",
     "emoji": "🍢",
     "price": 5000,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "김밥"
+      "김밥",
+      "야채김밥"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "분식김밥"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "김",
+      "채소"
+    ],
+    "temperature": "상온",
+    "foodType": "밥",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 403,
@@ -999,13 +1843,29 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "라볶이"
+      "라볶이",
+      "라볶이 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "떡볶이"
+    ],
+    "mainIngredients": [
+      "떡",
+      "면"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 404,
@@ -1016,14 +1876,29 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "순대"
+      "순대",
+      "순대 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "순대 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "순대"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 405,
@@ -1034,14 +1909,30 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "어묵우동"
+      "어묵우동",
+      "어묵우동 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "우동"
+    ],
+    "mainIngredients": [
+      "어묵",
+      "면"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 406,
@@ -1052,14 +1943,30 @@
     "spice": 2,
     "portion": "가볍게",
     "keywords": [
-      "쫄면"
+      "쫄면",
+      "쫄면 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "분식"
+    ],
+    "mainIngredients": [
+      "면",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 407,
@@ -1070,14 +1977,30 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "잔치국수"
+      "잔치국수",
+      "잔치국수 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "국수"
+    ],
+    "mainIngredients": [
+      "면",
+      "멸치"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 408,
@@ -1088,14 +2011,30 @@
     "spice": 2,
     "portion": "가볍게",
     "keywords": [
-      "비빔국수"
+      "비빔국수",
+      "비빔국수 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "국수"
+    ],
+    "mainIngredients": [
+      "면",
+      "고추장"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 409,
@@ -1106,14 +2045,30 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "만두"
+      "만두",
+      "만두 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "만두 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "밀가루",
+      "고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "만두",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 410,
@@ -1124,13 +2079,29 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "치즈떡볶이"
+      "치즈떡볶이",
+      "치즈떡볶이 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "떡볶이"
+    ],
+    "mainIngredients": [
+      "떡",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 411,
@@ -1141,32 +2112,65 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "참치김밥"
+      "참치김밥",
+      "참치김밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "김밥"
+    ],
+    "mainIngredients": [
+      "참치",
+      "쌀",
+      "김"
+    ],
+    "temperature": "상온",
+    "foodType": "밥",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 412,
-    "name": "튀김덮밥",
+    "name": "새우튀김덮밥",
     "category": "분식",
     "emoji": "🍢",
     "price": 9500,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "튀김덮밥"
+      "새우튀김덮밥",
+      "새우튀김덮밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "튀김덮밥"
+    ],
+    "mainIngredients": [
+      "새우",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 501,
@@ -1177,13 +2181,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "치즈버거"
+      "치즈버거",
+      "치즈버거 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "치즈",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 502,
@@ -1194,13 +2215,29 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "치킨버거"
+      "치킨버거",
+      "치킨버거 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 503,
@@ -1211,30 +2248,62 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "핫도그"
+      "핫도그",
+      "핫도그 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "핫도그 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "소시지",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 504,
-    "name": "치킨",
+    "name": "후라이드치킨",
     "category": "패스트푸드",
     "emoji": "🍗",
-    "price": 19000,
+    "price": 12000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "치킨"
+      "후라이드치킨",
+      "후라이드치킨 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "치킨"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 505,
@@ -1245,30 +2314,62 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "치킨텐더"
+      "치킨텐더",
+      "치킨텐더 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "치킨"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 506,
-    "name": "토스트",
+    "name": "버터토스트",
     "category": "패스트푸드",
     "emoji": "🍞",
     "price": 6500,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "토스트"
+      "버터토스트",
+      "버터토스트 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "토스트"
+    ],
+    "mainIngredients": [
+      "빵",
+      "버터"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 507,
@@ -1279,30 +2380,63 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "베이글 샌드위치"
+      "베이글 샌드위치",
+      "베이글 샌드위치 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "베이글"
+    ],
+    "mainIngredients": [
+      "베이글",
+      "채소"
+    ],
+    "temperature": "상온",
+    "foodType": "빵",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 508,
-    "name": "랩 샌드위치",
+    "name": "채소 랩",
     "category": "패스트푸드",
     "emoji": "🌯",
     "price": 9000,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "랩 샌드위치"
+      "채소 랩",
+      "채소 랩 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "랩 샌드위치"
+    ],
+    "mainIngredients": [
+      "채소",
+      "또르띠야"
+    ],
+    "temperature": "상온",
+    "foodType": "간편식",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 509,
@@ -1313,13 +2447,29 @@
     "spice": 1,
     "portion": "가볍게",
     "keywords": [
-      "타코"
+      "타코",
+      "타코 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "멕시칸 음식점"
+    ],
+    "mainIngredients": [
+      "고기",
+      "또르띠야"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 510,
@@ -1330,30 +2480,64 @@
     "spice": 1,
     "portion": "든든하게",
     "keywords": [
-      "부리토"
+      "부리토",
+      "부리토 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "멕시칸 음식점"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "고기",
+      "또르띠야"
+    ],
+    "temperature": "상온",
+    "foodType": "간편식",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 511,
-    "name": "감자튀김과 버거",
+    "name": "버거 세트",
     "category": "패스트푸드",
     "emoji": "🍔",
     "price": 12000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "감자튀김과 버거"
+      "버거 세트",
+      "버거 세트 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "빵",
+      "감자"
+    ],
+    "temperature": "상온",
+    "foodType": "정식",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 512,
@@ -1364,31 +2548,63 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "피시앤칩스"
+      "피시앤칩스",
+      "피시앤칩스 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "피시앤칩스 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "생선",
+      "감자"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 601,
-    "name": "쌀국수",
+    "name": "해산물쌀국수",
     "category": "아시안",
     "emoji": "🍜",
     "price": 11000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "쌀국수"
+      "해산물쌀국수",
+      "해산물쌀국수 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "쌀국수"
+    ],
+    "mainIngredients": [
+      "해산물",
+      "쌀국수"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 602,
@@ -1399,14 +2615,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "팟타이"
+      "팟타이",
+      "팟타이 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "태국 음식점"
+    ],
+    "mainIngredients": [
+      "쌀국수",
+      "새우"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 603,
@@ -1417,14 +2649,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "분짜"
+      "분짜",
+      "분짜 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "베트남 음식점"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "쌀국수"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 604,
@@ -1435,14 +2683,31 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "반미"
+      "반미",
+      "반미 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "베트남 음식점"
+    ],
+    "mainIngredients": [
+      "빵",
+      "돼지고기"
+    ],
+    "temperature": "상온",
+    "foodType": "빵",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 605,
@@ -1453,14 +2718,30 @@
     "spice": 1,
     "portion": "든든하게",
     "keywords": [
-      "나시고렝"
+      "나시고렝",
+      "나시고렝 볶음밥"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "인도네시아 음식점"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 606,
@@ -1471,14 +2752,30 @@
     "spice": 1,
     "portion": "든든하게",
     "keywords": [
-      "미고렝"
+      "미고렝",
+      "미고렝 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "인도네시아 음식점"
+    ],
+    "mainIngredients": [
+      "면",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 607,
@@ -1486,17 +2783,33 @@
     "category": "아시안",
     "emoji": "🍜",
     "price": 14000,
-    "spice": 3,
+    "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "똠얌꿍"
+      "똠얌꿍",
+      "똠얌꿍 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "태국 음식점"
+    ],
+    "mainIngredients": [
+      "새우",
+      "버섯"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 608,
@@ -1507,32 +2820,64 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "그린커리"
+      "그린커리",
+      "그린커리 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "태국 커리"
+    ],
+    "mainIngredients": [
+      "코코넛밀크",
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 609,
-    "name": "인도커리",
+    "name": "인도식 치킨커리",
     "category": "아시안",
     "emoji": "🍜",
     "price": 15000,
     "spice": 1,
     "portion": "든든하게",
     "keywords": [
-      "인도커리"
+      "치킨커리",
+      "인도 치킨카레"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "인도커리"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "카레"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 610,
@@ -1543,14 +2888,29 @@
     "spice": 1,
     "portion": "든든하게",
     "keywords": [
-      "탄두리치킨"
+      "탄두리치킨",
+      "탄두리치킨 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "인도 음식점"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 611,
@@ -1561,14 +2921,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "카오팟"
+      "카오팟",
+      "카오팟 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "태국 음식점"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 612,
@@ -1577,16 +2953,33 @@
     "emoji": "🍜",
     "price": 16000,
     "spice": 0,
-    "portion": "가볍게",
+    "portion": "든든하게",
     "keywords": [
-      "월남쌈"
+      "월남쌈",
+      "월남쌈 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "베트남 음식점"
+    ],
+    "mainIngredients": [
+      "라이스페이퍼",
+      "채소",
+      "고기"
+    ],
+    "temperature": "상온",
+    "foodType": "간편식",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 701,
@@ -1597,13 +2990,29 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "닭가슴살 샐러드"
+      "닭가슴살 샐러드",
+      "닭가슴살 샐러드 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 702,
@@ -1614,13 +3023,30 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "연어 포케"
+      "연어 포케",
+      "연어 포케 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "포케"
+    ],
+    "mainIngredients": [
+      "연어",
+      "쌀",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 703,
@@ -1631,13 +3057,30 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "두부 포케"
+      "두부 포케",
+      "두부 포케 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "포케"
+    ],
+    "mainIngredients": [
+      "두부",
+      "쌀",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 704,
@@ -1648,30 +3091,63 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "에그 샌드위치"
+      "에그 샌드위치",
+      "에그 샌드위치 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "샌드위치"
+    ],
+    "mainIngredients": [
+      "달걀",
+      "빵"
+    ],
+    "temperature": "상온",
+    "foodType": "빵",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 705,
     "name": "그릭요거트 볼",
     "category": "가벼운 식사",
     "emoji": "🥗",
-    "price": 9500,
+    "price": 9000,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "그릭요거트 볼"
+      "그릭요거트 볼",
+      "그릭요거트볼"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "그릭요거트"
+    ],
+    "mainIngredients": [
+      "요거트",
+      "과일"
+    ],
+    "temperature": "차가움",
+    "foodType": "간편식",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 706,
@@ -1682,30 +3158,63 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "아보카도 토스트"
+      "아보카도 토스트",
+      "아보카도 토스트 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "토스트"
+    ],
+    "mainIngredients": [
+      "아보카도",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 707,
-    "name": "수프",
+    "name": "감자 수프",
     "category": "가벼운 식사",
     "emoji": "🥗",
     "price": 8500,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "수프"
+      "감자 수프",
+      "감자 수프 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "수프"
+    ],
+    "mainIngredients": [
+      "감자",
+      "우유"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 708,
@@ -1716,13 +3225,29 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "리코타 샐러드"
+      "리코타 샐러드",
+      "리코타 샐러드 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "리코타치즈",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 709,
@@ -1733,30 +3258,30 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "참치 샌드위치"
+      "참치 샌드위치",
+      "참치 샌드위치 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
-  },
-  {
-    "id": 710,
-    "name": "닭고기 랩",
-    "category": "가벼운 식사",
-    "emoji": "🥗",
-    "price": 10500,
-    "spice": 0,
-    "portion": "가볍게",
-    "keywords": [
-      "닭고기 랩"
     ],
-    "ageGroups": [
-      "20대",
-      "30~40대",
-      "50대 이상"
-    ]
+    "relatedKeywords": [
+      "샌드위치"
+    ],
+    "mainIngredients": [
+      "참치",
+      "빵"
+    ],
+    "temperature": "상온",
+    "foodType": "빵",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 711,
@@ -1767,13 +3292,29 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "메밀 샐러드"
+      "메밀 샐러드",
+      "메밀 샐러드 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "메밀",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 712,
@@ -1784,13 +3325,29 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "과일 요거트"
+      "과일 요거트",
+      "과일 요거트 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "요거트"
+    ],
+    "mainIngredients": [
+      "과일",
+      "요거트"
+    ],
+    "temperature": "차가움",
+    "foodType": "간편식",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 713,
@@ -1801,32 +3358,64 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "콩나물국밥"
+      "콩나물국밥",
+      "콩나물국밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "국밥"
+    ],
+    "mainIngredients": [
+      "콩나물",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 714,
     "name": "감자탕",
     "category": "한식",
     "emoji": "🍚",
-    "price": 11000,
+    "price": 12000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "감자탕"
+      "감자탕",
+      "감자탕 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "감자탕 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "돼지등뼈",
+      "감자"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 715,
@@ -1837,12 +3426,28 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "닭곰탕"
+      "닭곰탕",
+      "닭곰탕 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "닭곰탕 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 716,
@@ -1853,14 +3458,30 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "제육덮밥"
+      "제육덮밥",
+      "제육덮밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "제육"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 717,
@@ -1871,12 +3492,28 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "청국장"
+      "청국장",
+      "청국장 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "찌개"
+    ],
+    "mainIngredients": [
+      "청국장",
+      "두부"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 718,
@@ -1887,32 +3524,64 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "낙지볶음"
+      "낙지볶음",
+      "낙지볶음 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "낙지요리"
+    ],
+    "mainIngredients": [
+      "낙지",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "볶음",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 719,
     "name": "불고기전골",
     "category": "한식",
     "emoji": "🍚",
-    "price": 12000,
+    "price": 15000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "불고기전골"
+      "불고기전골",
+      "불고기전골 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "불고기"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "버섯"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "전골",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 720,
@@ -1923,28 +3592,59 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "고등어구이"
+      "고등어구이",
+      "고등어구이 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "생선구이"
+    ],
+    "mainIngredients": [
+      "고등어"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 721,
     "name": "버섯전골",
     "category": "한식",
     "emoji": "🍚",
-    "price": 9000,
+    "price": 13000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "버섯전골"
+      "버섯전골",
+      "버섯전골 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "전골"
+    ],
+    "mainIngredients": [
+      "버섯",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "전골",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 722,
@@ -1955,14 +3655,31 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "오야코동"
+      "오야코동",
+      "오야코동 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "일본식 덮밥"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "달걀",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 723,
@@ -1973,14 +3690,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "연어초밥"
+      "연어초밥",
+      "연어초밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "초밥"
+    ],
+    "mainIngredients": [
+      "연어",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 724,
@@ -1991,14 +3724,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "참치초밥"
+      "참치초밥",
+      "참치초밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "초밥"
+    ],
+    "mainIngredients": [
+      "참치",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 725,
@@ -2009,14 +3758,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "돈코츠라멘"
+      "돈코츠라멘",
+      "돈코츠 라멘"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "라멘"
+    ],
+    "mainIngredients": [
+      "면",
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 726,
@@ -2027,14 +3792,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "미소라멘"
+      "미소라멘",
+      "미소 라멘"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "라멘"
+    ],
+    "mainIngredients": [
+      "면",
+      "된장"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 727,
@@ -2042,17 +3823,33 @@
     "category": "일식",
     "emoji": "🍣",
     "price": 11000,
-    "spice": 2,
+    "spice": 1,
     "portion": "든든하게",
     "keywords": [
-      "나가사키짬뽕"
+      "나가사키짬뽕",
+      "나가사키짬뽕 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "일식 면요리"
+    ],
+    "mainIngredients": [
+      "면",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 728,
@@ -2063,14 +3860,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "유산슬덮밥"
+      "유산슬덮밥",
+      "유산슬덮밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식 요리"
+    ],
+    "mainIngredients": [
+      "해산물",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 729,
@@ -2081,32 +3894,64 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "볶음짬뽕"
+      "볶음짬뽕",
+      "볶음짬뽕 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중국집"
+    ],
+    "mainIngredients": [
+      "면",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 730,
     "name": "고추잡채",
     "category": "중식",
     "emoji": "🥟",
-    "price": 11000,
+    "price": 15000,
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "고추잡채"
+      "고추잡채",
+      "고추잡채 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식 요리"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "피망"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "볶음",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 731,
@@ -2117,14 +3962,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "새우볶음밥"
+      "새우볶음밥",
+      "새우볶음밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식 볶음밥"
+    ],
+    "mainIngredients": [
+      "새우",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 732,
@@ -2135,14 +3996,605 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "토마토계란볶음"
+      "토마토계란볶음",
+      "토마토계란볶음 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식 요리"
+    ],
+    "mainIngredients": [
+      "토마토",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "볶음",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1053,
+    "name": "탕수육",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 14000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "탕수육",
+      "탕수육 전문점"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식튀김"
+    ],
+    "mainIngredients": [
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1054,
+    "name": "간짜장",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 10000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "간짜장",
+      "간 짜장"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "짜장면"
+    ],
+    "mainIngredients": [
+      "면",
+      "춘장"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1055,
+    "name": "삼선짜장",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "삼선짜장",
+      "삼선 짜장"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "짜장면"
+    ],
+    "mainIngredients": [
+      "면",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1056,
+    "name": "삼선짬뽕",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 13000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "삼선짬뽕",
+      "삼선 짬뽕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "짬뽕"
+    ],
+    "mainIngredients": [
+      "면",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1057,
+    "name": "백짬뽕",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 12000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "백짬뽕",
+      "하얀짬뽕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "짬뽕"
+    ],
+    "mainIngredients": [
+      "면",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1058,
+    "name": "고추짬뽕",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 12000,
+    "spice": 3,
+    "portion": "든든하게",
+    "keywords": [
+      "고추짬뽕",
+      "매운짬뽕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "짬뽕"
+    ],
+    "mainIngredients": [
+      "면",
+      "고추"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1059,
+    "name": "깐풍기",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 15000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "깐풍기",
+      "깐풍 치킨"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식닭요리"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1060,
+    "name": "깐쇼새우",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 18000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "깐쇼새우",
+      "칠리새우"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식새우요리"
+    ],
+    "mainIngredients": [
+      "새우"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1061,
+    "name": "양꼬치",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 17000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "양꼬치",
+      "양 꼬치"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "양고기구이"
+    ],
+    "mainIngredients": [
+      "양고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1062,
+    "name": "마라반",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 13000,
+    "spice": 3,
+    "portion": "든든하게",
+    "keywords": [
+      "마라반",
+      "마라비빔"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "마라요리"
+    ],
+    "mainIngredients": [
+      "채소",
+      "고기",
+      "마라"
+    ],
+    "temperature": "상온",
+    "foodType": "볶음",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1063,
+    "name": "중국식 냉면",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "중국식 냉면",
+      "중국냉면"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식면"
+    ],
+    "mainIngredients": [
+      "면",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1064,
+    "name": "기스면",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 10000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "기스면",
+      "기스 면"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식면"
+    ],
+    "mainIngredients": [
+      "면",
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1065,
+    "name": "울면",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 10000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "울면",
+      "울 면"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식면"
+    ],
+    "mainIngredients": [
+      "면",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1066,
+    "name": "고추잡채밥",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 12000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "고추잡채밥",
+      "고추잡채 덮밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식덮밥"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "피망",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1067,
+    "name": "동파육",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 19000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "동파육",
+      "동파 육"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식고기요리"
+    ],
+    "mainIngredients": [
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "찜",
+    "cookingMethod": "조리기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1068,
+    "name": "샤오롱바오",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 10000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "샤오롱바오",
+      "소룡포"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "딤섬"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "만두",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1069,
+    "name": "군만두",
+    "category": "중식",
+    "emoji": "🥟",
+    "price": 7000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "군만두",
+      "중국식 군만두"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "중식만두"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "만두",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 733,
@@ -2153,14 +4605,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "중국식 가지덮밥"
+      "중국식 가지덮밥",
+      "중국식 가지덮밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "중식 덮밥"
+    ],
+    "mainIngredients": [
+      "가지",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 734,
@@ -2171,14 +4639,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "봉골레 파스타"
+      "봉골레 파스타",
+      "봉골레 파스타 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "조개"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 735,
@@ -2189,14 +4673,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "버섯 리조또"
+      "버섯 리조또",
+      "버섯 리조또 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "리조또"
+    ],
+    "mainIngredients": [
+      "버섯",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 736,
@@ -2207,50 +4707,96 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "토마토 리조또"
+      "토마토 리조또",
+      "토마토 리조또 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "리조또"
+    ],
+    "mainIngredients": [
+      "토마토",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 737,
     "name": "치킨 스테이크",
     "category": "양식",
     "emoji": "🍝",
-    "price": 12000,
+    "price": 15000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "치킨 스테이크"
+      "치킨 스테이크",
+      "치킨 스테이크 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "그릴 레스토랑"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 738,
     "name": "연어 스테이크",
     "category": "양식",
     "emoji": "🍝",
-    "price": 13000,
+    "price": 18000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "연어 스테이크"
+      "연어 스테이크",
+      "연어 스테이크 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "그릴 레스토랑"
+    ],
+    "mainIngredients": [
+      "연어"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 739,
@@ -2261,193 +4807,3216 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "미트볼 파스타"
+      "미트볼 파스타",
+      "미트볼 파스타 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "다진고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 740,
     "name": "치즈 오믈렛",
     "category": "양식",
     "emoji": "🍝",
-    "price": 16000,
+    "price": 13000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "치즈 오믈렛"
+      "치즈 오믈렛",
+      "치즈 오믈렛 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "오믈렛"
+    ],
+    "mainIngredients": [
+      "달걀",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 741,
     "name": "버섯 크림수프",
     "category": "양식",
     "emoji": "🍝",
-    "price": 12000,
+    "price": 10000,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "버섯 크림수프"
+      "버섯 크림수프",
+      "버섯 크림수프 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "수프"
+    ],
+    "mainIngredients": [
+      "버섯",
+      "크림"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1070,
+    "name": "까르보나라",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 16000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "까르보나라",
+      "카르보나라"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "달걀",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1071,
+    "name": "로제 파스타",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 16000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "로제 파스타",
+      "로제파스타"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "토마토",
+      "크림"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1072,
+    "name": "해산물 파스타",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 18000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "해산물 파스타",
+      "해물파스타"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1073,
+    "name": "라구 파스타",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 17000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "라구 파스타",
+      "라구파스타"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "소고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1074,
+    "name": "감바스",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 16000,
+    "spice": 1,
+    "portion": "가볍게",
+    "keywords": [
+      "감바스",
+      "감바스 알 아히요"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "스페인요리"
+    ],
+    "mainIngredients": [
+      "새우",
+      "마늘"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1075,
+    "name": "폭립",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 25000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "폭립",
+      "바베큐립"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "바비큐"
+    ],
+    "mainIngredients": [
+      "돼지갈비"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1076,
+    "name": "비프스튜",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 19000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "비프스튜",
+      "비프 스튜"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "스튜"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1077,
+    "name": "바질 페스토 파스타",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 17000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "바질 페스토 파스타",
+      "바질파스타"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "파스타"
+    ],
+    "mainIngredients": [
+      "면",
+      "바질"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1078,
+    "name": "로제 리조또",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 16000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "로제 리조또",
+      "로제리조또"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "리조또"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "토마토",
+      "크림"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1079,
+    "name": "해산물 리조또",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 18000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "해산물 리조또",
+      "해물리조또"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "리조또"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1080,
+    "name": "빠에야",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 20000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "빠에야",
+      "파에야"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "스페인요리"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "해산물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1081,
+    "name": "프렌치토스트",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 11000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "프렌치토스트",
+      "프렌치 토스트"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "브런치"
+    ],
+    "mainIngredients": [
+      "빵",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1082,
+    "name": "에그 베네딕트",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 16000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "에그 베네딕트",
+      "에그베네딕트"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "브런치"
+    ],
+    "mainIngredients": [
+      "달걀",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1083,
+    "name": "라따뚜이",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 16000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "라따뚜이",
+      "라타투이"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "프랑스요리"
+    ],
+    "mainIngredients": [
+      "가지",
+      "토마토"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "채소",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1084,
+    "name": "치킨 파르미자나",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 19000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "치킨 파르미자나",
+      "치킨 파마산"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "이탈리안"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1085,
+    "name": "미트로프",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 18000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "미트로프",
+      "미트 로프"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "양식고기요리"
+    ],
+    "mainIngredients": [
+      "다진소고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1086,
+    "name": "클램차우더",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 12000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "클램차우더",
+      "클램 차우더"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "수프"
+    ],
+    "mainIngredients": [
+      "조개",
+      "크림"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1087,
+    "name": "프렌치 어니언 수프",
+    "category": "양식",
+    "emoji": "🍝",
+    "price": 12000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "프렌치 어니언 수프",
+      "양파수프"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "수프"
+    ],
+    "mainIngredients": [
+      "양파",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 742,
     "name": "토마토 수프",
     "category": "양식",
     "emoji": "🍝",
-    "price": 13000,
+    "price": 10000,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "토마토 수프"
+      "토마토 수프",
+      "토마토 수프 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "수프"
+    ],
+    "mainIngredients": [
+      "토마토"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 743,
     "name": "떡만둣국",
-    "category": "분식",
-    "emoji": "🍢",
-    "price": 6000,
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 10000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "떡만둣국"
+      "떡만둣국",
+      "떡만둣국 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "만둣국"
+    ],
+    "mainIngredients": [
+      "떡",
+      "만두"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 744,
     "name": "치즈김밥",
     "category": "분식",
     "emoji": "🍢",
-    "price": 10000,
+    "price": 5500,
     "spice": 0,
-    "portion": "든든하게",
+    "portion": "가볍게",
     "keywords": [
-      "치즈김밥"
+      "치즈김밥",
+      "치즈김밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "김밥"
+    ],
+    "mainIngredients": [
+      "치즈",
+      "쌀",
+      "김"
+    ],
+    "temperature": "상온",
+    "foodType": "밥",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1088,
+    "name": "로제떡볶이",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 10000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "로제떡볶이",
+      "로제 떡볶이"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "떡볶이"
+    ],
+    "mainIngredients": [
+      "떡",
+      "크림"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1089,
+    "name": "국물떡볶이",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 7000,
+    "spice": 2,
+    "portion": "가볍게",
+    "keywords": [
+      "국물떡볶이",
+      "국물 떡볶이"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "떡볶이"
+    ],
+    "mainIngredients": [
+      "떡",
+      "어묵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1090,
+    "name": "즉석떡볶이",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 12000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "즉석떡볶이",
+      "즉석 떡볶이"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "떡볶이"
+    ],
+    "mainIngredients": [
+      "떡",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "낮음"
+  },
+  {
+    "id": 1091,
+    "name": "라면",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 5000,
+    "spice": 2,
+    "portion": "가볍게",
+    "keywords": [
+      "라면",
+      "분식라면"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "분식"
+    ],
+    "mainIngredients": [
+      "면"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1092,
+    "name": "어묵",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 5000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "어묵",
+      "오뎅"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "분식"
+    ],
+    "mainIngredients": [
+      "생선살"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1093,
+    "name": "모둠튀김",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 7000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "모둠튀김",
+      "모듬튀김"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "분식튀김"
+    ],
+    "mainIngredients": [
+      "채소",
+      "오징어"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1094,
+    "name": "비빔만두",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 8000,
+    "spice": 2,
+    "portion": "가볍게",
+    "keywords": [
+      "비빔만두",
+      "비빔 만두"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "분식만두"
+    ],
+    "mainIngredients": [
+      "만두",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "만두",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1095,
+    "name": "돈가스김밥",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 6000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "돈가스김밥",
+      "돈까스김밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "김밥"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "돼지고기"
+    ],
+    "temperature": "상온",
+    "foodType": "밥",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1096,
+    "name": "컵밥",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 7000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "컵밥",
+      "컵 밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "덮밥"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "고기"
+    ],
+    "temperature": "상온",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1097,
+    "name": "떡꼬치",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 4000,
+    "spice": 2,
+    "portion": "가볍게",
+    "keywords": [
+      "떡꼬치",
+      "떡 꼬치"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "분식"
+    ],
+    "mainIngredients": [
+      "떡"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1098,
+    "name": "김치만두",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 7000,
+    "spice": 1,
+    "portion": "가볍게",
+    "keywords": [
+      "김치만두",
+      "김치 만두"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "만두"
+    ],
+    "mainIngredients": [
+      "김치",
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "만두",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1099,
+    "name": "고기만두",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 7000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "고기만두",
+      "고기 만두"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "만두"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "만두",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1100,
+    "name": "라면김밥 세트",
+    "category": "분식",
+    "emoji": "🍢",
+    "price": 9000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "라면김밥 세트",
+      "라면 김밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "분식"
+    ],
+    "mainIngredients": [
+      "면",
+      "쌀"
+    ],
+    "temperature": "상온",
+    "foodType": "정식",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 745,
     "name": "계란김밥",
     "category": "분식",
     "emoji": "🍢",
-    "price": 7000,
+    "price": 5500,
     "spice": 0,
-    "portion": "든든하게",
+    "portion": "가볍게",
     "keywords": [
-      "계란김밥"
+      "계란김밥",
+      "계란김밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "김밥"
+    ],
+    "mainIngredients": [
+      "달걀",
+      "쌀",
+      "김"
+    ],
+    "temperature": "상온",
+    "foodType": "밥",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1035,
+    "name": "치즈카츠",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 14000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "치즈카츠",
+      "치즈돈까스"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "돈카츠"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1036,
+    "name": "안심카츠",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 14000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "안심카츠",
+      "히레카츠"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "돈카츠"
+    ],
+    "mainIngredients": [
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1037,
+    "name": "쇼유라멘",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "쇼유라멘",
+      "쇼유 라멘"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "라멘"
+    ],
+    "mainIngredients": [
+      "면",
+      "간장"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1038,
+    "name": "시오라멘",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "시오라멘",
+      "시오 라멘"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "라멘"
+    ],
+    "mainIngredients": [
+      "면",
+      "소금"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1039,
+    "name": "냉모밀",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 10000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "냉모밀",
+      "냉메밀"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "소바"
+    ],
+    "mainIngredients": [
+      "메밀"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1040,
+    "name": "카레우동",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 11000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "카레우동",
+      "카레 우동"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "우동"
+    ],
+    "mainIngredients": [
+      "면",
+      "카레"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1041,
+    "name": "오코노미야키",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 14000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "오코노미야키",
+      "오코노미야끼"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "일본식 철판요리"
+    ],
+    "mainIngredients": [
+      "양배추",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "전",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1042,
+    "name": "타코야키",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 7000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "타코야키",
+      "타코야끼"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "일본식 간식"
+    ],
+    "mainIngredients": [
+      "문어",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1043,
+    "name": "장어덮밥",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 24000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "장어덮밥",
+      "우나기동"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "일식덮밥"
+    ],
+    "mainIngredients": [
+      "장어",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1044,
+    "name": "가라아게",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 10000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "가라아게",
+      "카라아게"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "일식튀김"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1045,
+    "name": "치라시스시",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 18000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "치라시스시",
+      "치라시 초밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "초밥"
+    ],
+    "mainIngredients": [
+      "생선",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1046,
+    "name": "카이센동",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 22000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "카이센동",
+      "해산물덮밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "일식덮밥"
+    ],
+    "mainIngredients": [
+      "해산물",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1047,
+    "name": "멘치카츠",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "멘치카츠",
+      "멘치 카츠"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "일식카츠"
+    ],
+    "mainIngredients": [
+      "다진고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1048,
+    "name": "츠케멘",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 13000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "츠케멘",
+      "츠케 면"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "라멘"
+    ],
+    "mainIngredients": [
+      "면",
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1049,
+    "name": "마제소바",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 12000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "마제소바",
+      "마제 소바"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "라멘"
+    ],
+    "mainIngredients": [
+      "면",
+      "다진고기"
+    ],
+    "temperature": "상온",
+    "foodType": "면",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1050,
+    "name": "키츠네우동",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 9000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "키츠네우동",
+      "유부우동"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "우동"
+    ],
+    "mainIngredients": [
+      "면",
+      "유부"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1051,
+    "name": "스키야키",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 23000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "스키야키",
+      "스키야끼"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "일식전골"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "전골",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "낮음"
+  },
+  {
+    "id": 1052,
+    "name": "야키토리 덮밥",
+    "category": "일식",
+    "emoji": "🍣",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "야키토리 덮밥",
+      "닭꼬치덮밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "일식덮밥"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 746,
     "name": "유부초밥",
-    "category": "분식",
-    "emoji": "🍢",
+    "category": "일식",
+    "emoji": "🍣",
     "price": 8000,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "유부초밥"
+      "유부초밥",
+      "유부초밥 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "유부초밥 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "유부",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 747,
     "name": "물냉면",
-    "category": "분식",
-    "emoji": "🍢",
-    "price": 9000,
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "물냉면"
+      "물냉면",
+      "물 냉면"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "냉면"
+    ],
+    "mainIngredients": [
+      "메밀",
+      "육수"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 748,
     "name": "비빔냉면",
-    "category": "분식",
-    "emoji": "🍢",
-    "price": 10000,
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "비빔냉면"
+      "비빔냉면",
+      "비빔 냉면"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "냉면"
+    ],
+    "mainIngredients": [
+      "메밀",
+      "고추장"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1000,
+    "name": "삼겹살",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 18000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "삼겹살",
+      "삼겹살구이"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "돼지고기구이"
+    ],
+    "mainIngredients": [
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "낮음"
+  },
+  {
+    "id": 1001,
+    "name": "목살구이",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 18000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "목살구이",
+      "돼지목살"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "돼지고기구이"
+    ],
+    "mainIngredients": [
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "낮음"
+  },
+  {
+    "id": 1002,
+    "name": "돼지갈비",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 19000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "돼지갈비",
+      "양념돼지갈비"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "갈비구이"
+    ],
+    "mainIngredients": [
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "낮음"
+  },
+  {
+    "id": 1003,
+    "name": "닭갈비",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 15000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "닭갈비",
+      "철판닭갈비"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "닭요리"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "양배추"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "볶음",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1004,
+    "name": "닭볶음탕",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 17000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "닭볶음탕",
+      "닭도리탕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "닭요리"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "감자"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1005,
+    "name": "찜닭",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 16000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "찜닭",
+      "안동찜닭"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "닭요리"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "당면"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "찜",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1006,
+    "name": "족발",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 19000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "족발",
+      "왕족발"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "족발보쌈"
+    ],
+    "mainIngredients": [
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "찜",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1007,
+    "name": "순대국밥",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "순대국밥",
+      "순댓국"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "국밥"
+    ],
+    "mainIngredients": [
+      "순대",
+      "돼지고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1008,
+    "name": "뼈해장국",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 12000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "뼈해장국",
+      "뼈다귀해장국"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "해장국"
+    ],
+    "mainIngredients": [
+      "돼지등뼈",
+      "우거지"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1009,
+    "name": "추어탕",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 13000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "추어탕",
+      "남원추어탕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "탕"
+    ],
+    "mainIngredients": [
+      "미꾸라지",
+      "우거지"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1010,
+    "name": "김치볶음밥",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 9000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "김치볶음밥",
+      "김치 볶음밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "볶음밥"
+    ],
+    "mainIngredients": [
+      "김치",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1011,
+    "name": "오징어볶음",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 13000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "오징어볶음",
+      "오징어 볶음"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "해물볶음"
+    ],
+    "mainIngredients": [
+      "오징어",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "볶음",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1012,
+    "name": "콩국수",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "콩국수",
+      "콩 국수"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "국수"
+    ],
+    "mainIngredients": [
+      "콩",
+      "국수"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1013,
+    "name": "곱창구이",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 24000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "곱창구이",
+      "소곱창구이"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "곱창"
+    ],
+    "mainIngredients": [
+      "소곱창"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "낮음"
+  },
+  {
+    "id": 1014,
+    "name": "갈치조림",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 15000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "갈치조림",
+      "갈치 조림"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "생선조림"
+    ],
+    "mainIngredients": [
+      "갈치",
+      "무"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "조림",
+    "cookingMethod": "조리기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1015,
+    "name": "고등어조림",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 12000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "고등어조림",
+      "고등어 조림"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "생선조림"
+    ],
+    "mainIngredients": [
+      "고등어",
+      "무"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "조림",
+    "cookingMethod": "조리기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1016,
+    "name": "생선구이정식",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 14000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "생선구이정식",
+      "생선구이 백반"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "생선구이"
+    ],
+    "mainIngredients": [
+      "생선",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "정식",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1017,
+    "name": "백반",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 10000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "백반",
+      "가정식백반"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "한식백반"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "반찬"
+    ],
+    "temperature": "상온",
+    "foodType": "정식",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1018,
+    "name": "돌솥비빔밥",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "돌솥비빔밥",
+      "돌솥 비빔밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "비빔밥"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1019,
+    "name": "회덮밥",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 14000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "회덮밥",
+      "회 덮밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "회덮밥 전문점"
+    ],
+    "mainIngredients": [
+      "생선",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1020,
+    "name": "오징어덮밥",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "오징어덮밥",
+      "오징어 덮밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "해물덮밥"
+    ],
+    "mainIngredients": [
+      "오징어",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1021,
+    "name": "낙지덮밥",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 13000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "낙지덮밥",
+      "낙지 덮밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "낙지볶음"
+    ],
+    "mainIngredients": [
+      "낙지",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1022,
+    "name": "매운갈비찜",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 20000,
+    "spice": 3,
+    "portion": "든든하게",
+    "keywords": [
+      "매운갈비찜",
+      "매운 갈비찜"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "갈비찜"
+    ],
+    "mainIngredients": [
+      "갈비",
+      "고추"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "찜",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1023,
+    "name": "불닭",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 15000,
+    "spice": 3,
+    "portion": "든든하게",
+    "keywords": [
+      "불닭",
+      "매운불닭"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "매운닭요리"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "고추"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1024,
+    "name": "아귀찜",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 20000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "아귀찜",
+      "아구찜"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "해물찜"
+    ],
+    "mainIngredients": [
+      "아귀",
+      "콩나물"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "찜",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1025,
+    "name": "해물탕",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 20000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "해물탕",
+      "해물 탕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "해물요리"
+    ],
+    "mainIngredients": [
+      "해산물",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1026,
+    "name": "알탕",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 13000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "알탕",
+      "알 탕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "생선탕"
+    ],
+    "mainIngredients": [
+      "생선알",
+      "두부"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1027,
+    "name": "동태찌개",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "동태찌개",
+      "동태탕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "생선찌개"
+    ],
+    "mainIngredients": [
+      "동태",
+      "무"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1028,
+    "name": "황태해장국",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "황태해장국",
+      "황태국"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "해장국"
+    ],
+    "mainIngredients": [
+      "황태",
+      "무"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1029,
+    "name": "소머리국밥",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 13000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "소머리국밥",
+      "소머리 국밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "국밥"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1030,
+    "name": "도가니탕",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 17000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "도가니탕",
+      "도가니 탕"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "곰탕"
+    ],
+    "mainIngredients": [
+      "소도가니"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1031,
+    "name": "떡국",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 10000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "떡국",
+      "사골떡국"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "떡국 전문점"
+    ],
+    "mainIngredients": [
+      "떡",
+      "달걀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1032,
+    "name": "들깨칼국수",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "들깨칼국수",
+      "들깨 칼국수"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "칼국수"
+    ],
+    "mainIngredients": [
+      "들깨",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1033,
+    "name": "막국수",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 11000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "막국수",
+      "메밀막국수"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "메밀국수"
+    ],
+    "mainIngredients": [
+      "메밀",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "면",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1034,
+    "name": "육회비빔밥",
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 15000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "육회비빔밥",
+      "육회 비빔밥"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "비빔밥"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "쌀"
+    ],
+    "temperature": "차가움",
+    "foodType": "밥",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 749,
     "name": "수제비",
-    "category": "분식",
-    "emoji": "🍢",
-    "price": 7000,
+    "category": "한식",
+    "emoji": "🍚",
+    "price": 10000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "수제비"
+      "수제비",
+      "수제비 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "수제비 전문점 음식점"
+    ],
+    "mainIngredients": [
+      "밀가루",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "국물",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 750,
@@ -2458,13 +8027,29 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "새우버거"
+      "새우버거",
+      "새우버거 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "새우",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 751,
@@ -2475,13 +8060,29 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "불고기버거"
+      "불고기버거",
+      "불고기버거 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 752,
@@ -2492,98 +8093,851 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "베이컨버거"
+      "베이컨버거",
+      "베이컨버거 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "베이컨",
+      "소고기",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 753,
     "name": "치킨랩",
     "category": "패스트푸드",
     "emoji": "🌯",
-    "price": 8500,
+    "price": 10000,
     "spice": 0,
-    "portion": "든든하게",
+    "portion": "가볍게",
     "keywords": [
-      "치킨랩"
+      "치킨랩",
+      "닭고기 랩"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "랩 샌드위치"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "또르띠야"
+    ],
+    "temperature": "상온",
+    "foodType": "간편식",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 754,
     "name": "치즈피자",
     "category": "패스트푸드",
     "emoji": "🍕",
-    "price": 10500,
+    "price": 10000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "치즈피자"
+      "치즈피자",
+      "치즈 피자"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "피자"
+    ],
+    "mainIngredients": [
+      "치즈",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 755,
     "name": "페퍼로니피자",
     "category": "패스트푸드",
     "emoji": "🍕",
-    "price": 11500,
+    "price": 11000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "페퍼로니피자"
+      "페퍼로니피자",
+      "페퍼로니 피자"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "피자"
+    ],
+    "mainIngredients": [
+      "페퍼로니",
+      "치즈",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 756,
     "name": "고구마피자",
     "category": "패스트푸드",
     "emoji": "🍕",
-    "price": 12500,
+    "price": 12000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "고구마피자"
+      "고구마피자",
+      "고구마 피자"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "피자"
+    ],
+    "mainIngredients": [
+      "고구마",
+      "치즈",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 757,
     "name": "포테이토피자",
     "category": "패스트푸드",
     "emoji": "🍕",
-    "price": 8500,
+    "price": 11000,
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "포테이토피자"
+      "포테이토피자",
+      "포테이토 피자"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "피자"
+    ],
+    "mainIngredients": [
+      "감자",
+      "치즈",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1101,
+    "name": "양념치킨",
+    "category": "패스트푸드",
+    "emoji": "🍗",
+    "price": 13000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "양념치킨",
+      "양념 치킨"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "치킨"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1102,
+    "name": "간장치킨",
+    "category": "패스트푸드",
+    "emoji": "🍗",
+    "price": 13000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "간장치킨",
+      "간장 치킨"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "치킨"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "간장"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1103,
+    "name": "순살치킨",
+    "category": "패스트푸드",
+    "emoji": "🍗",
+    "price": 13000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "순살치킨",
+      "순살 치킨"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "치킨"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1104,
+    "name": "수제버거",
+    "category": "패스트푸드",
+    "emoji": "🍔",
+    "price": 13000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "수제버거",
+      "수제 버거"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1105,
+    "name": "더블치즈버거",
+    "category": "패스트푸드",
+    "emoji": "🍔",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "더블치즈버거",
+      "더블 치즈버거"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "치즈",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1106,
+    "name": "불고기피자",
+    "category": "패스트푸드",
+    "emoji": "🍕",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "불고기피자",
+      "불고기 피자"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "피자"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "치즈",
+      "밀가루"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1107,
+    "name": "콤비네이션피자",
+    "category": "패스트푸드",
+    "emoji": "🍕",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "콤비네이션피자",
+      "콤비네이션 피자"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "피자"
+    ],
+    "mainIngredients": [
+      "고기",
+      "채소",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1108,
+    "name": "하와이안피자",
+    "category": "패스트푸드",
+    "emoji": "🍕",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "하와이안피자",
+      "하와이안 피자"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "피자"
+    ],
+    "mainIngredients": [
+      "파인애플",
+      "햄",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1109,
+    "name": "마늘치킨",
+    "category": "패스트푸드",
+    "emoji": "🍗",
+    "price": 13000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "마늘치킨",
+      "마늘 치킨"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "치킨"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "마늘"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1110,
+    "name": "닭강정",
+    "category": "패스트푸드",
+    "emoji": "🍗",
+    "price": 10000,
+    "spice": 1,
+    "portion": "가볍게",
+    "keywords": [
+      "닭강정",
+      "닭 강정"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "치킨"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1111,
+    "name": "치킨너겟",
+    "category": "패스트푸드",
+    "emoji": "🍗",
+    "price": 7000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "치킨너겟",
+      "치킨 너겟"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "치킨"
+    ],
+    "mainIngredients": [
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "튀김",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1112,
+    "name": "치킨샌드위치",
+    "category": "패스트푸드",
+    "emoji": "🍗",
+    "price": 9000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "치킨샌드위치",
+      "치킨 샌드위치"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "샌드위치"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1113,
+    "name": "핫치킨버거",
+    "category": "패스트푸드",
+    "emoji": "🍔",
+    "price": 10000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "핫치킨버거",
+      "매운치킨버거"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "튀기기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1114,
+    "name": "머쉬룸버거",
+    "category": "패스트푸드",
+    "emoji": "🍔",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "머쉬룸버거",
+      "버섯버거"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "햄버거"
+    ],
+    "mainIngredients": [
+      "버섯",
+      "소고기",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1115,
+    "name": "에그토스트",
+    "category": "패스트푸드",
+    "emoji": "🥪",
+    "price": 6000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "에그토스트",
+      "계란토스트"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "토스트"
+    ],
+    "mainIngredients": [
+      "달걀",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1116,
+    "name": "햄치즈토스트",
+    "category": "패스트푸드",
+    "emoji": "🥪",
+    "price": 7000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "햄치즈토스트",
+      "햄치즈 토스트"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "토스트"
+    ],
+    "mainIngredients": [
+      "햄",
+      "치즈",
+      "빵"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "빵",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1117,
+    "name": "치킨부리토",
+    "category": "패스트푸드",
+    "emoji": "🍗",
+    "price": 12000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "치킨부리토",
+      "치킨브리또"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "부리토"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "쌀",
+      "또르띠야"
+    ],
+    "temperature": "상온",
+    "foodType": "간편식",
+    "cookingMethod": "말기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1118,
+    "name": "비프타코",
+    "category": "패스트푸드",
+    "emoji": "🌮",
+    "price": 11000,
+    "spice": 1,
+    "portion": "가볍게",
+    "keywords": [
+      "비프타코",
+      "소고기타코"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "타코"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "또르띠야"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1119,
+    "name": "나초와 칠리",
+    "category": "패스트푸드",
+    "emoji": "🌯",
+    "price": 10000,
+    "spice": 1,
+    "portion": "가볍게",
+    "keywords": [
+      "나초와 칠리",
+      "칠리나초"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "멕시칸"
+    ],
+    "mainIngredients": [
+      "옥수수",
+      "콩",
+      "고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 758,
@@ -2594,13 +8948,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "치킨퀘사디아"
+      "치킨퀘사디아",
+      "치킨퀘사디아 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대"
-    ]
+    ],
+    "relatedKeywords": [
+      "멕시칸 음식점"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "치즈",
+      "또르띠야"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "간편식",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 759,
@@ -2611,14 +8982,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "소고기쌀국수"
+      "소고기쌀국수",
+      "소고기 쌀국수"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "쌀국수"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "쌀국수"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 760,
@@ -2629,14 +9016,30 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "똠얌쌀국수"
+      "똠얌쌀국수",
+      "똠얌 쌀국수"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "태국 음식점"
+    ],
+    "mainIngredients": [
+      "쌀국수",
+      "새우"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
   },
   {
     "id": 761,
@@ -2647,14 +9050,507 @@
     "spice": 2,
     "portion": "든든하게",
     "keywords": [
-      "레드커리"
+      "레드커리",
+      "레드커리 전문점"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "태국 커리"
+    ],
+    "mainIngredients": [
+      "코코넛밀크",
+      "고추"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1120,
+    "name": "닭고기쌀국수",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "닭고기쌀국수",
+      "치킨쌀국수"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "쌀국수"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "쌀국수"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1121,
+    "name": "팟카파오",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 12000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "팟카파오",
+      "팟카파오무쌉"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "태국덮밥"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "바질",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1122,
+    "name": "푸팟퐁커리",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 19000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "푸팟퐁커리",
+      "푸팟퐁 카레"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "태국커리"
+    ],
+    "mainIngredients": [
+      "게",
+      "카레"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1123,
+    "name": "버터치킨커리",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 15000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "버터치킨커리",
+      "버터치킨 카레"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "인도커리"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "버터"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1124,
+    "name": "비리야니",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 15000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "비리야니",
+      "치킨비리야니"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "인도요리"
+    ],
+    "mainIngredients": [
+      "쌀",
+      "닭고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "찌기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1125,
+    "name": "분보후에",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 13000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "분보후에",
+      "분보 후에"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "베트남쌀국수"
+    ],
+    "mainIngredients": [
+      "쌀국수",
+      "소고기"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1126,
+    "name": "카오만까이",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 12000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "카오만까이",
+      "카오만가이"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "태국요리"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "밥",
+    "cookingMethod": "삶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1127,
+    "name": "락사",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 14000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "락사",
+      "락사누들"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "동남아면"
+    ],
+    "mainIngredients": [
+      "면",
+      "코코넛밀크"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1128,
+    "name": "사테",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 12000,
+    "spice": 1,
+    "portion": "가볍게",
+    "keywords": [
+      "사테",
+      "사테 꼬치"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "동남아꼬치"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "땅콩"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "구이",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1129,
+    "name": "미분",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 11000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "미분",
+      "볶음쌀국수"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "동남아면"
+    ],
+    "mainIngredients": [
+      "쌀국수",
+      "채소"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "볶기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1130,
+    "name": "분팃느엉",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 13000,
+    "spice": 0,
+    "portion": "든든하게",
+    "keywords": [
+      "분팃느엉",
+      "분 팃 느엉"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "베트남요리"
+    ],
+    "mainIngredients": [
+      "돼지고기",
+      "쌀국수"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "굽기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1131,
+    "name": "카오소이",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 14000,
+    "spice": 2,
+    "portion": "든든하게",
+    "keywords": [
+      "카오소이",
+      "카오 소이"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "태국면"
+    ],
+    "mainIngredients": [
+      "면",
+      "닭고기",
+      "카레"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "면",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "보통"
+  },
+  {
+    "id": 1132,
+    "name": "팔락파니르",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 15000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "팔락파니르",
+      "팔락 파니르"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "인도커리"
+    ],
+    "mainIngredients": [
+      "시금치",
+      "치즈"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1133,
+    "name": "달커리",
+    "category": "아시안",
+    "emoji": "🍜",
+    "price": 12000,
+    "spice": 1,
+    "portion": "든든하게",
+    "keywords": [
+      "달커리",
+      "달 카레"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "인도커리"
+    ],
+    "mainIngredients": [
+      "렌틸콩"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 762,
@@ -2665,14 +9561,30 @@
     "spice": 0,
     "portion": "든든하게",
     "keywords": [
-      "치킨티카마살라"
+      "치킨티카마살라",
+      "치킨 티카 마살라"
     ],
     "ageGroups": [
       "10대",
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "인도 음식점"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "토마토"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "카레",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 763,
@@ -2683,13 +9595,29 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "두부 샐러드"
+      "두부 샐러드",
+      "두부 샐러드 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "두부",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 764,
@@ -2700,13 +9628,29 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "연어 샐러드"
+      "연어 샐러드",
+      "연어 샐러드 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "연어",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 765,
@@ -2717,30 +9661,29 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "병아리콩 샐러드"
+      "병아리콩 샐러드",
+      "병아리콩 샐러드 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
-  },
-  {
-    "id": 766,
-    "name": "그릭요거트볼",
-    "category": "가벼운 식사",
-    "emoji": "🥗",
-    "price": 8500,
-    "spice": 0,
-    "portion": "가볍게",
-    "keywords": [
-      "그릭요거트볼"
     ],
-    "ageGroups": [
-      "20대",
-      "30~40대",
-      "50대 이상"
-    ]
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "병아리콩",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 767,
@@ -2751,13 +9694,30 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "버섯 샌드위치"
+      "버섯 샌드위치",
+      "버섯 샌드위치 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "샌드위치"
+    ],
+    "mainIngredients": [
+      "버섯",
+      "빵"
+    ],
+    "temperature": "상온",
+    "foodType": "빵",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 768,
@@ -2768,13 +9728,31 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "토마토 모차렐라 샌드위치"
+      "토마토 모차렐라 샌드위치",
+      "토마토 모차렐라 샌드위치 전문점"
     ],
     "ageGroups": [
       "20대",
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "샌드위치"
+    ],
+    "mainIngredients": [
+      "토마토",
+      "모차렐라",
+      "빵"
+    ],
+    "temperature": "상온",
+    "foodType": "빵",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 769,
@@ -2785,28 +9763,480 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "단호박죽"
+      "단호박죽",
+      "단호박죽 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "죽 전문점"
+    ],
+    "mainIngredients": [
+      "단호박",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "죽",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 770,
     "name": "전복죽",
     "category": "가벼운 식사",
     "emoji": "🥗",
-    "price": 7500,
+    "price": 15000,
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "전복죽"
+      "전복죽",
+      "전복죽 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "죽 전문점"
+    ],
+    "mainIngredients": [
+      "전복",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "죽",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1134,
+    "name": "닭가슴살 포케",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 12000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "닭가슴살 포케",
+      "치킨포케"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "포케"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "쌀",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1135,
+    "name": "참치 포케",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 14000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "참치 포케",
+      "참치포케"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "포케"
+    ],
+    "mainIngredients": [
+      "참치",
+      "쌀",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1136,
+    "name": "콥샐러드",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 12000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "콥샐러드",
+      "콥 샐러드"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "달걀",
+      "채소",
+      "닭고기"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1137,
+    "name": "시저샐러드",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 11000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "시저샐러드",
+      "시저 샐러드"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "로메인",
+      "치즈"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1138,
+    "name": "햄치즈 샌드위치",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 8000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "햄치즈 샌드위치",
+      "햄치즈샌드위치"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "샌드위치"
+    ],
+    "mainIngredients": [
+      "햄",
+      "치즈",
+      "빵"
+    ],
+    "temperature": "상온",
+    "foodType": "빵",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1139,
+    "name": "크루아상 샌드위치",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 9000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "크루아상 샌드위치",
+      "크로와상샌드위치"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "샌드위치"
+    ],
+    "mainIngredients": [
+      "빵",
+      "햄",
+      "채소"
+    ],
+    "temperature": "상온",
+    "foodType": "빵",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1140,
+    "name": "소고기죽",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 12000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "소고기죽",
+      "소고기 죽"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "죽 전문점"
+    ],
+    "mainIngredients": [
+      "소고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "죽",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1141,
+    "name": "닭죽",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 11000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "닭죽",
+      "닭 죽"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "죽 전문점"
+    ],
+    "mainIngredients": [
+      "닭고기",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "죽",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1142,
+    "name": "오트밀",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 8000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "오트밀",
+      "오트밀 볼"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "브런치"
+    ],
+    "mainIngredients": [
+      "귀리",
+      "우유"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "죽",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "아침",
+      "점심"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1143,
+    "name": "새우 샐러드",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 12000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "새우 샐러드",
+      "새우샐러드"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "새우",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1144,
+    "name": "아보카도 샐러드",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 12000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "아보카도 샐러드",
+      "아보카도샐러드"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "샐러드"
+    ],
+    "mainIngredients": [
+      "아보카도",
+      "채소"
+    ],
+    "temperature": "차가움",
+    "foodType": "샐러드",
+    "cookingMethod": "혼합",
+    "mealTimes": [
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
+  },
+  {
+    "id": 1145,
+    "name": "흑임자죽",
+    "category": "가벼운 식사",
+    "emoji": "🥗",
+    "price": 10000,
+    "spice": 0,
+    "portion": "가볍게",
+    "keywords": [
+      "흑임자죽",
+      "흑임자 죽"
+    ],
+    "ageGroups": [
+      "10대",
+      "20대",
+      "30~40대",
+      "50대 이상"
+    ],
+    "relatedKeywords": [
+      "죽 전문점"
+    ],
+    "mainIngredients": [
+      "검은깨",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "죽",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   },
   {
     "id": 771,
@@ -2817,11 +10247,28 @@
     "spice": 0,
     "portion": "가볍게",
     "keywords": [
-      "야채죽"
+      "야채죽",
+      "야채죽 전문점"
     ],
     "ageGroups": [
       "30~40대",
       "50대 이상"
-    ]
+    ],
+    "relatedKeywords": [
+      "죽 전문점"
+    ],
+    "mainIngredients": [
+      "채소",
+      "쌀"
+    ],
+    "temperature": "따뜻함",
+    "foodType": "죽",
+    "cookingMethod": "끓이기",
+    "mealTimes": [
+      "아침",
+      "점심",
+      "저녁"
+    ],
+    "deliverySuitability": "높음"
   }
 ]

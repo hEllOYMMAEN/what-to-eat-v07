@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {coords,limiter,singleFlight} from '../server/protection.js';
+test('coordinates reject empty and invalid values',()=>{for(const x of ['', ' ', '91', undefined, ['1']])assert.equal(coords(x,'127'),null);assert.deepEqual(coords('0','0'),{lat:0,lng:0})});
+test('simultaneous identical requests share work but completed data is not retained',async()=>{const run=singleFlight();let n=0;const fn=async()=>++n;assert.deepEqual(await Promise.all([run('a',fn),run('a',fn)]),[1,1]);assert.equal(await run('a',fn),2)});
+test('rate limiter rejects excessive requests',()=>{const f=limiter(1);let n=0;const res={set(){},status(s){assert.equal(s,429);return this},json(){n++}};f({ip:'a'},res,()=>n++);f({ip:'a'},res,()=>assert.fail());assert.equal(n,2)});

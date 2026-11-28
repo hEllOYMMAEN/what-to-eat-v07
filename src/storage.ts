@@ -1,0 +1,5 @@
+const legacyMealIds:Record<number,number>={10:747,710:753,766:705};
+const canonicalMealId=(id:number)=>legacyMealIds[id]??id;
+const validId=(id:unknown):id is number=>typeof id==='number'&&Number.isSafeInteger(id)&&id>0;
+export function load<T>(key:string,fallback:T):T{try{const v=localStorage.getItem(key);if(!v)return fallback;const p=JSON.parse(v);if(key==='wte-favorites'||key==='wte-draw-history'){if(!Array.isArray(p))return fallback;const ids=p.filter(validId).map(canonicalMealId);return (key==='wte-favorites'?[...new Set(ids)]:ids) as T}if(key==='wte-history-v09'){if(!Array.isArray(p))return fallback;return p.filter(e=>e&&validId(e.mealId)).map(e=>({mealId:canonicalMealId(e.mealId),at:typeof e.at==='number'&&Number.isFinite(e.at)&&Math.abs(e.at)<=8640000000000000?e.at:null})).slice(0,500) as T}if(key==='wte-total-draws')return (typeof p==='number'&&Number.isSafeInteger(p)&&p>=0?p:fallback) as T;if(typeof p!==typeof fallback)return fallback;return p as T}catch{return fallback}}
+export function save(key:string,value:unknown){try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}}

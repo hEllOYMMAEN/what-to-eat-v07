@@ -1,2 +1,2 @@
 export type Category = '한식'|'일식'|'중식'|'양식'|'분식'|'패스트푸드'|'아시안'|'가벼운 식사';
-export type Meal = {id:number;name:string;category:Category;emoji:string;price:number;spice:0|1|2|3;portion:'가볍게'|'든든하게';keywords:string[];ageGroups:string[]};
+export type Meal = {id:number;name:string;category:Category;emoji:string;price:number;spice:0|1|2|3;portion:'가볍게'|'든든하게';keywords:string[];ageGroups:string[];relatedKeywords?:string[];mainIngredients?:string[];temperature?:'따뜻함'|'차가움'|'상온';foodType?:string;cookingMethod?:string;mealTimes?:string[];deliverySuitability?:'높음'|'보통'|'낮음'};

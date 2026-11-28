@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import ts from 'typescript';import {readFileSync} from 'node:fs';const source=ts.transpileModule(readFileSync(new URL('../src/storage.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;const {load,save}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+const data=new Map();globalThis.localStorage={getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)};
+test('legacy favorite IDs migrate and invalid entries are discarded',()=>{save('wte-favorites',[10,747,710,766,null,'1']);assert.deepEqual(load('wte-favorites',[]),[747,753,705])});
+test('invalid stored shapes fall back',()=>{save('wte-favorites',3);assert.deepEqual(load('wte-favorites',[]),[]);save('wte-total-draws',-1);assert.equal(load('wte-total-draws',0),0)});
+test('history migration preserves timestamp and handles malformed rows',()=>{save('wte-history-v09',[{mealId:10,at:123},null,{mealId:710,at:'bad'}]);assert.deepEqual(load('wte-history-v09',[]),[{mealId:747,at:123},{mealId:753,at:null}])});

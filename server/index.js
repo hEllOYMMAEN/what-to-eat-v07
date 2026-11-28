@@ -1,36 +1,30 @@
+import {installSync} from './favorites-sync.js';
+import {coords,limiter,singleFlight} from './protection.js';
 import express from 'express';
 import 'dotenv/config';
-import {filterRelevantPlaces} from './place-relevance.js';
+import {validFilters,validIds,matches,chooseMeal} from './recommendation.js';
+import {searchPlaces} from './place-search.js';
 import {readFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-const app=express();
+const app=express();app.disable('x-powered-by');if(process.env.TRUST_PROXY==='1')app.set('trust proxy',1);app.use((_req,res,next)=>{res.set({'X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY','Referrer-Policy':'strict-origin-when-cross-origin'});next()});app.use('/api',limiter(180));const externalLimit=limiter(30);const share=singleFlight();
 app.use(express.json({limit:'20kb'}));
 const meals=JSON.parse(await readFile(new URL('./data/menus.json',import.meta.url),'utf8'));
+installSync(app,meals);
 const categories=['전체 랜덤',...new Set(meals.map(m=>m.category))];
 const emojis=Object.fromEntries(meals.map(m=>[m.category,m.emoji]));emojis['전체 랜덤']='🎲';
-const allowedModes=['상관없음','방문','배달'];
 const ageGroups=['전체 연령', '10대', '20대', '30~40대', '50대 이상'];
-function validFilters(f={}) {return {ageGroup:ageGroups.includes(f.ageGroup)?f.ageGroup:'전체 연령',category:typeof f.category==='string'&&categories.includes(f.category)?f.category:'전체 랜덤',budget:[0,10000,15000,20000].includes(f.budget)?f.budget:0,spice:[0,1,2,3].includes(f.spice)?f.spice:3,portion:['상관없음','가볍게','든든하게'].includes(f.portion)?f.portion:'상관없음',mode:allowedModes.includes(f.mode)?f.mode:'상관없음'};}
-function validIds(ids){return Array.isArray(ids)?ids.filter(x=>Number.isInteger(x)).slice(0,300):[];}
-function matches(f,excluded){return meals.filter(m=>(f.ageGroup==='전체 연령'||m.ageGroups.includes(f.ageGroup))&&(f.category==='전체 랜덤'||m.category===f.category)&&(!f.budget||m.price<=f.budget)&&m.spice<=f.spice&&(f.portion==='상관없음'||m.portion===f.portion)&&!excluded.includes(m.id));}
 app.get('/api/health',(_req,res)=>res.json({ok:true,menuCount:meals.length}));
 app.get('/api/categories',(_req,res)=>res.json({categories,categoryEmojis:emojis,ageGroups}));
 app.get('/api/menus',(_req,res)=>res.json({menus:meals}));
-app.post('/api/recommend/count',(req,res)=>{const f=validFilters(req.body?.filters);res.json({count:matches(f,validIds(req.body?.excluded)).length});});
-app.post('/api/recommend',(req,res)=>{const f=validFilters(req.body?.filters);const excluded=validIds(req.body?.excluded);const seen=validIds(req.body?.seen);const eligible=matches(f,excluded);if(!eligible.length)return res.status(404).json({error:'조건에 맞는 메뉴가 없어요. 조건을 완화해 주세요.'});// Exclude the last 30 actual recommendations, not the last 30 unique menu IDs.
-// When a narrow filter exhausts its choices, release the oldest history entries
-// only as much as needed to keep the recommendation button usable.
-const recent=seen.slice(-30);
-let pool=eligible.filter(m=>!recent.includes(m.id));
-if(!pool.length){
-  for(let release=1;release<=recent.length;release++){
-    const blocked=recent.slice(release);
-    pool=eligible.filter(m=>!blocked.includes(m.id));
-    if(pool.length)break;
-  }
-}
-const meal=pool[Math.floor(Math.random()*pool.length)];res.json({meal,eligibleCount:eligible.length});});
+app.post('/api/recommend/count',(req,res)=>{const f=validFilters(req.body?.filters,categories,ageGroups);res.json({count:matches(meals,f,validIds(req.body?.excluded)).length});});
+app.post('/api/recommend',(req,res)=>{
+  const f=validFilters(req.body?.filters,categories,ageGroups);
+  const time=['아침','점심','저녁'].includes(req.body?.mealTime)?req.body.mealTime:'';
+  const result=chooseMeal(meals,f,validIds(req.body?.excluded),validIds(req.body?.seen),validIds(req.body?.favorites),time);
+  if(!result.meal)return res.status(404).json({error:'조건에 맞는 메뉴가 없어요. 조건을 완화해 주세요.'});
+  res.json(result);
+});
 
 // Kakao REST key remains on the server. Never send it to React.
 const kakaoKey=(process.env.KAKAO_REST_API_KEY||'').trim();
@@ -46,40 +40,21 @@ async function kakao(path,params){
     return await r.json();
   }finally{clearTimeout(timer);}
 }
-function coords(lat,lng){const a=Number(lat),b=Number(lng);return Number.isFinite(a)&&a>=-90&&a<=90&&Number.isFinite(b)&&b>=-180&&b<=180?{lat:a,lng:b}:null;}
-// Broader terms are only used when the visitor explicitly requests related places.
-function relatedKeyword(menu){
-  const name=menu.name;
-  const groups=[
-    [/샌드위치|토스트|베이글|파니니|랩/, '샌드위치'],
-    [/샐러드|포케|포케볼/, '샐러드'],
-    [/피자/, '피자'], [/파스타|스파게티|알리오|까르보나라/, '파스타'],
-    [/리조또/, '이탈리안 레스토랑'], [/타코|퀘사디아|부리토|나초/, '멕시칸 음식점'],
-    [/햄버거|버거/, '햄버거'], [/핫도그/, '핫도그'],
-    [/치킨|닭강정/, '치킨'], [/초밥|스시|사시미/, '초밥'],
-    [/라멘|우동|소바/, '일식'], [/국밥/, '국밥'],
-    [/찌개|전골/, '한식'], [/스테이크/, '스테이크']
-  ];
-  for(const [pattern,keyword] of groups)if(pattern.test(name))return keyword;
-  const categoryTerms={'한식':'한식','일식':'일식','중식':'중식','양식':'양식','패스트푸드':'패스트푸드','분식':'분식','아시안':'아시아 음식점','디저트':'카페','샐러드':'샐러드'};
-  return categoryTerms[menu.category]||menu.category;
-}
-app.get('/api/places',async(req,res)=>{
+app.get('/api/places',externalLimit,async(req,res)=>{
   const keyword=typeof req.query.menu==='string'?req.query.menu.trim():'';
   const c=coords(req.query.lat,req.query.lng);
   if(!keyword||keyword.length>50||!c)return res.status(400).json({error:'메뉴명과 올바른 위도·경도가 필요합니다.'});
   const radius=Math.min(20000,Math.max(100,Number(req.query.radius)||3000));
   const related=req.query.related==='1';
   const matched=meals.find(m=>m.name===keyword);
-  if(related&&!matched)return res.status(400).json({error:'추천 메뉴에서만 관련 음식점을 검색할 수 있어요.'});
-  const searchTerm=related?relatedKeyword(matched):keyword;
+  if(!matched)return res.status(400).json({error:'추천 메뉴에서만 관련 음식점을 검색할 수 있어요.'});
+  const menu=matched;
   try{
-    const data=await kakao('/v2/local/search/keyword.json',{query:searchTerm,x:c.lng,y:c.lat,radius,sort:'distance',size:15});
-    const filtered=filterRelevantPlaces(keyword,data.documents||[]);
-    res.json({query:searchTerm,related,center:c,places:filtered.map(p=>({id:p.id,name:p.place_name,address:p.road_address_name||p.address_name,phone:p.phone||'',distance:p.distance?Number(p.distance):null,category:p.category_name,url:p.place_url,lat:Number(p.y),lng:Number(p.x)})),note:'키워드 검색 결과이며 해당 메뉴의 실제 판매 여부와 배달 가능 여부는 확인되지 않았습니다.'});
-  }catch(e){res.status(e.status||502).json({error:e.name==='AbortError'?'카카오 API 응답 시간이 초과되었습니다.':e.message||'장소 검색 실패'});}
+    const result=await share(JSON.stringify([keyword,c.lat,c.lng,radius,related]),()=>searchPlaces({menu,related,request:query=>kakao('/v2/local/search/keyword.json',{query,x:c.lng,y:c.lat,radius,sort:'accuracy',size:15,category_group_code:'FD6'})}));
+    res.json({query:result.queried.join(' · '),related,partial:result.partial,center:c,places:result.places.map(p=>({id:p.id,name:p.place_name,address:p.road_address_name||p.address_name,phone:p.phone||'',distance:p.distance==null||p.distance===''?null:Number(p.distance),category:p.category_name,url:p.place_url,lat:Number(p.y),lng:Number(p.x),relevance:p.relevance})),note:'키워드 검색 결과이며 해당 메뉴의 실제 판매 여부와 배달 가능 여부는 확인되지 않았습니다.'});
+  }catch(e){res.status(e.status||502).json({error:e.name==='AbortError'?'카카오 API 응답 시간이 초과되었습니다.':'음식점 검색에 실패했어요. 잠시 후 다시 시도해 주세요.'});}
 });
-app.get('/api/geocode',async(req,res)=>{
+app.get('/api/geocode',externalLimit,async(req,res)=>{
   const address=typeof req.query.address==='string'?req.query.address.trim():'';
   if(address.length<2||address.length>100)return res.status(400).json({error:'지역명 또는 주소를 2~100자로 입력해 주세요.'});
   try{
@@ -87,7 +62,7 @@ app.get('/api/geocode',async(req,res)=>{
     const p=data.documents?.[0];
     if(!p)return res.status(404).json({error:'해당 지역을 찾지 못했습니다. 역이나 주요 장소 이름을 입력해 주세요.'});
     res.json({name:p.place_name,address:p.road_address_name||p.address_name,lat:Number(p.y),lng:Number(p.x)});
-  }catch(e){res.status(e.status||502).json({error:e.name==='AbortError'?'지역 검색 시간이 초과되었습니다.':e.message||'지역 검색 실패'});}
+  }catch(e){res.status(e.status||502).json({error:e.name==='AbortError'?'지역 검색 시간이 초과되었습니다.':'지역 검색에 실패했어요. 잠시 후 다시 시도해 주세요.'});}
 });
 
 // Serve the built React app on Render and other single-service deployments.
