@@ -34,3 +34,9 @@ npm run dev:all
 - 지도는 SDK 로딩을 위해 인터넷 연결이 필요합니다. 음식점은 키워드 검색 결과이며 실제 메뉴 판매 여부는 보장하지 않습니다.
 - 스마트폰의 일반 HTTP LAN 접속은 위치 권한이 제한될 수 있으므로 지역명 검색을 사용하세요.
 - Vite 개발 서버는 테스트용이며 외부 인터넷에 그대로 공개하지 마세요.
+
+## v2.0.0 출시 준비
+Node.js 22 LTS 권장. `.env.example`을 `.env`로 복사하여 실제 카카오 키를 설정합니다. `npm ci`, `npm test`, `npm run build`, `npm start` 순으로 검증하세요. 개발은 `npm run dev:all`입니다. Render 빌드 명령은 `npm ci && npm run build`, 시작 명령은 `npm start`입니다. Render 환경변수에 KAKAO_REST_API_KEY와 VITE_KAKAO_JS_KEY를 설정하고 카카오 개발자 콘솔에 실제 서비스 도메인을 등록하세요. `.env`는 커밋하지 않습니다. 배포 후 HTTPS, 지도, 위치 권한, 배달 앱, 기존 저장 기록, 모바일 화면을 검증하세요. 공유 이미지의 절대 URL은 실제 배포 주소 확정 후 og:image로 설정하세요. 공식 배달 로고는 사용 허용 원본 확보 후 public/brands에 추가하세요. 서비스 워커는 포함하지 않습니다.
+
+## v2.1
+좋아요 기기 동기화: [설정 안내](README-v2.1.md).

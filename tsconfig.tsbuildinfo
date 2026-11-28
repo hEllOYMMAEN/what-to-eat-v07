@@ -1,1 +1,1 @@
-{"root":["./src/data.ts","./src/main.tsx","./src/vite-env.d.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/deliverylinks.tsx","./src/devicelink.tsx","./src/kakaoplacemap.tsx","./src/api.ts","./src/data.ts","./src/favoritessync.ts","./src/main.tsx","./src/storage.ts","./src/vite-env.d.ts","./src/screens/aboutscreen.tsx","./src/screens/favoritesscreen.tsx","./src/screens/filterscreen.tsx","./src/screens/historyscreen.tsx","./src/screens/homescreen.tsx","./src/screens/placesscreen.tsx","./src/screens/resultscreen.tsx"],"version":"5.9.3"}
